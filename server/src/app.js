@@ -11,6 +11,8 @@ const { semear } = require('./seed');
 const app = express();
 
 app.disable('x-powered-by');
+// Render/ Railway/Fly ficam atrás de proxy HTTPS; necessário para cookies secure e IP real.
+app.set('trust proxy', 1);
 app.use(helmet({ contentSecurityPolicy: false, crossOriginResourcePolicy: false }));
 app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: true }));

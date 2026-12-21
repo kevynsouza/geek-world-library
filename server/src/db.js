@@ -1,10 +1,28 @@
-const mysql = require('mysql2/promise');
+﻿const mysql = require('mysql2/promise');
+const fs = require('node:fs');
 const { env } = require('./env');
 
 let pool = null;
 
+function sslConfig() {
+  if (!env.DB_SSL) return undefined;
+  const ssl = {
+    minVersion: 'TLSv1.2',
+    rejectUnauthorized: env.DB_SSL_REJECT_UNAUTHORIZED,
+  };
+  const ca = (env.DB_SSL_CA || '').trim();
+  if (ca) {
+    // Aceita caminho para arquivo .pem/.crt ou o próprio PEM diretamente.
+    // Útil para Aiven (CA customizada). No TiDB Cloud Serverless, normalmente não é necessário.
+    ssl.ca = ca.includes('-----BEGIN')
+      ? ca.replace(/\\n/g, '\n')
+      : fs.readFileSync(ca, 'utf8');
+  }
+  return ssl;
+}
+
 function configBase() {
-  return {
+  const config = {
     host: env.DB_HOST,
     port: env.DB_PORT,
     user: env.DB_USER,
@@ -14,8 +32,10 @@ function configBase() {
     queueLimit: 0,
     charset: 'utf8mb4',
     dateStrings: true,
-    ...(env.DB_SSL ? { ssl: { rejectUnauthorized: false } } : {}),
   };
+  const ssl = sslConfig();
+  if (ssl) config.ssl = ssl;
+  return config;
 }
 
 async function ensureDatabase() {
@@ -23,9 +43,9 @@ async function ensureDatabase() {
   try {
     await temporario.query('CREATE DATABASE IF NOT EXISTS ?? CHARACTER SET utf8mb4', [env.DB_NAME]);
   } catch (erro) {
-    // Em bancos gerenciados (Railway) o banco já existe e o usuário pode não ter permissão para criá-lo.
+    // Em bancos gerenciados (Railway) o banco jÃ¡ existe e o usuÃ¡rio pode nÃ£o ter permissÃ£o para criÃ¡-lo.
     if (!/database exists|access denied/i.test(erro.message)) {
-      console.warn('[banco] Não foi possível garantir a criação do banco:', erro.message);
+      console.warn('[banco] NÃ£o foi possÃ­vel garantir a criaÃ§Ã£o do banco:', erro.message);
     }
   } finally {
     await temporario.end().catch(() => {});
@@ -79,7 +99,7 @@ async function criarTabelas() {
     FOREIGN KEY (leitor_id) REFERENCES leitor(id)
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`);
 
-  // Campos que o catálogo em arquivo possui e o esquema original não tinha.
+  // Campos que o catÃ¡logo em arquivo possui e o esquema original nÃ£o tinha.
   await pool.query(`CREATE TABLE IF NOT EXISTS livro_midia (
     isbn VARCHAR(40) NOT NULL,
     serie VARCHAR(100) NULL,
@@ -103,13 +123,14 @@ async function init() {
 }
 
 function query(sql, params = []) {
-  if (!pool) throw new Error('Banco de dados não inicializado.');
+  if (!pool) throw new Error('Banco de dados nÃ£o inicializado.');
   return pool.query(sql, params);
 }
 
 function getConnection() {
-  if (!pool) throw new Error('Banco de dados não inicializado.');
+  if (!pool) throw new Error('Banco de dados nÃ£o inicializado.');
   return pool.getConnection();
 }
 
 module.exports = { init, query, getConnection, get pool() { return pool; } };
+
