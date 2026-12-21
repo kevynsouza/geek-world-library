@@ -7,6 +7,17 @@ O **Geek World Library** é uma versão web completa do sistema de biblioteca Ge
 - **Site publicado (Railway):** https://gwl-web-production.up.railway.app
 - **Repositório:** este projeto (código-fonte do site)
 
+## Capturas de tela
+
+### Catálogo e séries de HQs
+![Catálogo principal](screenshots/catalogo.png)
+![Série Guerras Secretas](screenshots/serie-hq.png)
+
+### Painel Administrativo
+![Acervo — cadastro e edição](screenshots/admin-acervo.png)
+![Devoluções e multas](screenshots/admin-devolucoes.png)
+![Relatórios](screenshots/admin-relatorios.png)
+
 ## Funcionalidades
 
 - **Catálogo** com busca, filtro por categoria/tipo (HQ/Livro), cards de capa e pastas de série.
@@ -65,7 +76,7 @@ O catálogo vem de `server/assets/catalogo.txt` (seed para o banco).
 │   └── src/
 │       ├── components/     # banner, cards, modais, leitor HQ, tabela
 │       └── pages/          # catálogo, área do leitor, painel admin
-├── docs/prints/            # capturas de tela
+├── docs/screenshots/       # capturas de tela
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .env.example
