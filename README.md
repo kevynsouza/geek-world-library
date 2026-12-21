@@ -13,6 +13,20 @@ Versão web completa e fiel do sistema desktop **Geek World Library** (Java Swin
 ![Devoluções e multas](docs/screenshots/admin-devolucoes.png)
 ![Relatórios](docs/screenshots/admin-relatorios.png)
 
+## Sobre o projeto
+
+A **Geek World Library** nasceu como um projeto acadêmico (A3) focado na informatização e modernização da gestão de bibliotecas, alinhado ao **ODS 4 (Educação de Qualidade)** da ONU.
+
+O desenvolvimento seguiu etapas completas de engenharia de software — definição do modelo de processo, levantamento de requisitos funcionais e não funcionais (RF e RNF), estudo de viabilidade, prototipação de interfaces, diagramas UML (casos de uso e classes) e estrutura analítica do projeto (WBS).
+
+Após a versão desktop original em **Java Swing + MySQL**, o sistema foi migrado para a web com **Node.js, Express e React**, mantendo a compatibilidade com o banco de dados original e adicionando recursos como agrupamento de HQs por série e leitor integrado de arquivos `.cbz`/`.cbr`.
+
+### Integrantes do projeto original
+- Gabriel Paes
+- Isaque Augusto Oliveira
+- Kevyn Rodrigues Nunes de Souza
+- Pedro Henrique Silva Silveira
+
 ## Arquitetura
 
 ```text
@@ -76,7 +90,7 @@ Acesse `http://localhost:3000`.
 
 > **Atenção:** As credenciais acima existem apenas para fins de demonstração e teste local. Em produção pública, altere as senhas padrão.
 
-Na primeira inicialização o sistema cria as tabelas (se faltarem), semeia usuários/leitores e importa `server/assets/catalogo.txt` para o banco quando a tabela `livro` está vazia. O seed é idempotente: pode rodar quantas vezes quiser (`npm run seed`).
+Na primeira inicialização o sistema cria as tabelas (se faltarem), semeia usuários/leitores e importa `server/assets/catalogo.txt` para o banco quando a tabela `livro` está vazia. O seed é independente: pode rodar quantas vezes quiser (`npm run seed`).
 
 > **Segurança:** o ZIP original continha um `banco.properties` com credenciais reais. Rotacione essa senha no Railway antes de publicar. O `.env` está no `.gitignore`.
 
