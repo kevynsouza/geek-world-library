@@ -1,6 +1,14 @@
 ﻿# Geek World Library — Versão Web
 
 Versão web completa e fiel do sistema desktop **Geek World Library** (Java Swing + MySQL). Mantém o HUD preto/laranja, o catálogo visual em grade, a área do leitor, o painel administrativo e o leitor de HQs `.cbz`/`.cbr`, agora com uma API REST em Node.js e frontend React.
+## Aviso legal e direitos autorais
+
+Este repositório e a aplicação **Geek World Library** foram desenvolvidos exclusivamente para **fins acadêmicos, educacionais e de portfólio**.
+
+- O projeto **não hospeda, distribui nem incentiva a pirataria** ou o compartilhamento não autorizado de livros, HQs ou qualquer obra protegida por direitos autorais.
+- Títulos, autores, capas e sinopses exibidos nas capturas de tela e nos dados iniciais de demonstração têm caráter meramente ilustrativo para testar as funcionalidades do sistema (catálogo, busca, empréstimos e controle de prazos).
+- O leitor integrado de arquivos `.cbz`/`.cbr` destina-se apenas ao uso com **arquivos próprios, autorizados ou de domínio público**.
+- Caso você seja titular de algum direito autoral e identifique qualquer conteúdo indevido neste repositório, entre em contato para que a remoção seja feita imediatamente.
 
 ## Capturas de tela
 
