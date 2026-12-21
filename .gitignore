@@ -1,0 +1,22 @@
+node_modules/
+web/dist/
+server/storage/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Itens locais (não fazem parte do site)
+.vscode/
+autoclicker/
+
+# Arquivos locais de HQ (não versionar)
+*.cbz
+*.cbr
+*.rar
+*.pdf
+*.epub
+
+# Pacotes locais
+*.zip
+*.7z

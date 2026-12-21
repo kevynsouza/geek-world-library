@@ -1,0 +1,24 @@
+# Opcional: MySQL local para desenvolvimento.
+# Copie .env.example para .env e use DB_HOST=localhost, DB_PORT=3306,
+# DB_USER=gwl, DB_PASSWORD=gwl, DB_NAME=biblioteca_v3, DB_SSL=false.
+services:
+  mysql:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: biblioteca_v3
+      MYSQL_USER: gwl
+      MYSQL_PASSWORD: gwl
+    ports:
+      - "3306:3306"
+    volumes:
+      - gwl-mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  gwl-mysql:

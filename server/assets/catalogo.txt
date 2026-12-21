@@ -1,0 +1,40 @@
+# =====================================================================
+# CATALOGO.TXT - base de dados editável (salve sempre em UTF-8)
+# Uma linha por item, colunas separadas por | (barra vertical):
+#
+# tipo|serie|id|titulo|autor|categoria|capa|arquivo|descricao
+#
+#  tipo     = HQ ou Livro            (HQ = capa vermelha, Livro = capa verde)
+#  serie    = nome da pasta (ex.: Guerras Secretas). Vazio = item avulso
+#  capa     = link do Dropbox da imagem (.jpg ou .png) OU caminho local. Vazio = capa gerada
+#  arquivo  = link do Dropbox do arquivo .cbz OU caminho local. Vazio = sem botão Ler
+#
+# COMO PEGAR O LINK NO DROPBOX: botão direito no arquivo > Compartilhar > Criar link > Copiar.
+# Cole o link inteiro na coluna. O app troca dl=0 por dl=1 sozinho (download direto).
+# O 1o clique em "Ler" baixa o arquivo para a pasta cache/; depois abre na hora.
+# Se trocar o arquivo no mesmo link, apague a pasta cache/ para baixar de novo.
+# =====================================================================
+#
+# ---- Pasta: Guerras Secretas (volumes 0 a 9) ----
+HQ|Guerras Secretas|HQ-GS-0|Guerras Secretas #0|Jonathan Hickman|Super-heróis|https://www.dropbox.com/scl/fi/qy5lca7ckltr32eaobsco/guerras_secretas_00.jpg?rlkey=w2bv7ssld9ehjkf3lkmioh13r&st=6w6xxtkb&dl=0|https://www.dropbox.com/scl/fi/fn06ka1mh65elnxe9u2ma/Guerras-Secretas-00-2015-MK-SQ.cbz?rlkey=g9nqq24lmkpc19rj7lw5oqsmr&st=eeza6blj&dl=0|Edição especial (Free Comic Book Day) que apresenta a saga Guerras Secretas.
+
+HQ|Guerras Secretas|HQ-GS-1|Guerras Secretas #1|Jonathan Hickman|Super-heróis|https://www.dropbox.com/scl/fi/2p2q4hntmfdf33nwe5wv4/guerras_secretas_01.png?rlkey=ls6247tpf68x4c7zvj35bmqls&st=za9trbfo&dl=0|https://www.dropbox.com/scl/fi/kk3pm2hej3cquy3udz0gk/Guerras-Secretas-01-2015-MK-SQ.cbz?rlkey=m5vg68szelqgvh6ows459366o&st=f5j2dnwy&dl=0|Guerras Secretas (2015), edição #1. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+
+HQ|Guerras Secretas|HQ-GS-2|Guerras Secretas #2|Jonathan Hickman|Super-heróis|https://www.dropbox.com/scl/fi/gz5njvrcqq7ni0iaefwx0/guerras_secretas_02.png?rlkey=yg5vvbue7x9n0f4v78032ad4w&st=iqr3ugjk&dl=0|https://www.dropbox.com/scl/fi/j8intbshk4mp2ymmkm50z/Guerras-Secretas-02-2015-MK-SQ.cbz?rlkey=es2wkf4xj7t18r194lxec7t92&st=g2ur6vs1&dl=0|Guerras Secretas (2015), edição #2. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+
+HQ|Guerras Secretas|HQ-GS-3|Guerras Secretas #3|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-3.jpg||Guerras Secretas (2015), edição #3. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-4|Guerras Secretas #4|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-4.jpg||Guerras Secretas (2015), edição #4. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-5|Guerras Secretas #5|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-5.jpg||Guerras Secretas (2015), edição #5. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-6|Guerras Secretas #6|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-6.jpg||Guerras Secretas (2015), edição #6. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-7|Guerras Secretas #7|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-7.jpg||Guerras Secretas (2015), edição #7. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-8|Guerras Secretas #8|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-8.jpg||Guerras Secretas (2015), edição #8. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+HQ|Guerras Secretas|HQ-GS-9|Guerras Secretas #9|Jonathan Hickman|Super-heróis|/assets/capas/HQ-GS-9.jpg||Guerras Secretas (2015), edição #9. Roteiro de Jonathan Hickman, arte de Esad Ribic.
+#
+# ---- Livros e itens avulsos ----
+Livro||978-85-359-0277-5|Dom Casmurro|Machado de Assis|Romance|https://www.dropbox.com/scl/fi/n1wx2f148wjjxz3yhmcj9/Dom-Casmurro-Capa.jpg?rlkey=mk9zw0b2pp3pphci9y6ej4d3j&st=yudvus2l&dl=0|https://www.dropbox.com/scl/fi/qkm8gfz592flkvx1c3ggm/Dom-Casmurro.cbz?rlkey=3vxfbugopnhydw7np0br040fc&st=z5xq2l2v&dl=0|Clássico da literatura brasileira.
+
+Livro||978-85-359-0278-2|O Hobbit|J.R.R. Tolkien|Fantasia|https://www.dropbox.com/scl/fi/234npn76ybdrph5imdcu3/O-Hobbit-Capa.jpg?rlkey=2zymaq4gnrvm94em4hgxgxfzq&st=ddbeniyp&dl=0|https://www.dropbox.com/scl/fi/ur6kod8kpt3t1xtmwaotx/O-Hobbit.cbz?rlkey=fxam9u8o378sokyndb492ldzb&st=g0ijh2sr&dl=0|A jornada de Bilbo Bolseiro.
+
+Livro||LV-HP-1|Harry Potter e a Pedra Filosofal|J.K. Rowling|Fantasia|https://www.dropbox.com/scl/fi/8t44ddx4pdmhhg2l5vzb7/harry-potter-e-a-pedra-filosofal-Capa.jpg?rlkey=fhoeg58d0hei6t6s2ur270z21&st=khxpws9l1&dl=0|https://www.dropbox.com/scl/fi/ffx37etooaxcdjyd1mmbg/Harry-Potter.cbz?rlkey=wgxq41ulkurf3t2wwkvefx4o4&st=0bdi0ep9&dl=0|Harry descobre que é bruxo e começa os estudos em Hogwarts.
+
+Livro||LV-DB-1|Diário de um Banana|Jeff Kinney|Infantojuvenil|https://www.dropbox.com/scl/fi/thl7rkfuiuvpdxa2t9knv/Di-rio-de-um-banana-Capa.jpg?rlkey=14qvy1r7xdm1fp3pbmb39jxib&st=gtrj8gyn&dl=0|https://www.dropbox.com/scl/fi/ngjv4r6giyvxayk8fuoyl/Diario-de-um-Banana.cbz?rlkey=z6ft9eoi0ocnaogih2q730xw9&st=kclszrdi&dl=0|O diário bem-humorado de Greg Heffley no começo do ensino médio.

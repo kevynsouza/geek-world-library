@@ -1,0 +1,11 @@
+node_modules/
+web/node_modules/
+server/node_modules/
+web/dist/
+server/storage/
+.git/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
