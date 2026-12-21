@@ -7,20 +7,6 @@ O **Geek World Library** é uma versão web completa do sistema de biblioteca Ge
 - **Site publicado (Railway):** https://gwl-web-production.up.railway.app
 - **Repositório:** este projeto (código-fonte do site)
 
-## Prints
-
-### Catálogo
-![Catálogo](prints/catalogo.png)
-
-### Pasta de série (Guerras Secretas)
-![Guerras Secretas](prints/guerras-secretas.png)
-
-### Login do leitor
-![Login do leitor](prints/login-leitor.png)
-
-### Login administrativo
-![Login admin](prints/login-admin.png)
-
 ## Funcionalidades
 
 - **Catálogo** com busca, filtro por categoria/tipo (HQ/Livro), cards de capa e pastas de série.
